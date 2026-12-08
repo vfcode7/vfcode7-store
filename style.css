@@ -1,5 +1,5 @@
 
-/* Configurações gerais */
+
 * {
     box-sizing: border-box;
 }
@@ -16,7 +16,7 @@ body {
     color: #222;
 }
 
-/* Cabeçalho */
+
 header {
     display: flex;
     align-items: center;
@@ -43,7 +43,32 @@ header a:hover {
     color: #777;
 }
 
-/* Produtos */
+#banner {
+    width: 90%;
+    max-width: 1200px;
+    height: 350px;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+#banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .banner img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+    }
+}
+
 #produtos {
     max-width: 1100px;
     margin: 50px auto;
@@ -58,7 +83,7 @@ header a:hover {
     color: #777;
 }
 
-/* Organização dos cards */
+
 #produtos {
     display: flex;
     flex-wrap: wrap;
@@ -85,7 +110,7 @@ header a:hover {
     transform: translateY(-5px);
 }
 
-/* Imagens */
+
 #produtos img {
     width: 100%;
     max-width: 220px;
@@ -93,13 +118,12 @@ header a:hover {
     object-fit: contain;
 }
 
-/* Preços */
 #produtos article h3 {
     color: #111;
     font-size: 20px;
 }
 
-/* Botões */
+
 #produtos button {
     width: 100%;
     padding: 12px;
@@ -116,7 +140,7 @@ header a:hover {
     background-color: #444;
 }
 
-/* Rodapé */
+
 footer {
     background-color: #111;
     color: white;
@@ -125,7 +149,7 @@ footer {
     margin-top: 60px;
 }
 
-/* Responsividade */
+
 @media (max-width: 600px) {
     header {
         flex-direction: column;
