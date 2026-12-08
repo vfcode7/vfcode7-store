@@ -1,0 +1,142 @@
+
+/* Configurações gerais */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 8%;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+header a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+header a:hover {
+    color: #777;
+}
+
+/* Produtos */
+#produtos {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+#produtos h2 {
+    font-size: 30px;
+}
+
+#produtos > p {
+    color: #777;
+}
+
+/* Organização dos cards */
+#produtos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+#produtos h2,
+#produtos > p {
+    width: 100%;
+}
+
+#produtos article {
+    flex: 1 1 280px;
+    max-width: 350px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s;
+}
+
+#produtos article:hover {
+    transform: translateY(-5px);
+}
+
+/* Imagens */
+#produtos img {
+    width: 100%;
+    max-width: 220px;
+    height: 220px;
+    object-fit: contain;
+}
+
+/* Preços */
+#produtos article h3 {
+    color: #111;
+    font-size: 20px;
+}
+
+/* Botões */
+#produtos button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #111;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#produtos button:hover {
+    background-color: #444;
+}
+
+/* Rodapé */
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    header a {
+        margin: 0 8px;
+    }
+
+    #produtos article {
+        max-width: 100%;
+    }
+}
